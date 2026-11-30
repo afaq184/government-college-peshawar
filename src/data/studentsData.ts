@@ -18,6 +18,7 @@ import { BS_SPORTS_STUDENTS } from './bsSportsStudents';
 import { BS_ECONOMICS_STUDENTS } from './bsEconomicsStudents';
 import { BS_CS_STUDENTS } from './bsCsStudents';
 import { BS_MAX_STUDENTS } from './bsMaxStudents';
+import { BS_PHYSICS_STUDENTS } from './bsPhysicsStudents';
 import type { StudentRecord } from '../types/student';
 
 export type Student = StudentRecord;
@@ -121,6 +122,7 @@ export const STUDENTS: Student[] = [
   ...BS_ECONOMICS_STUDENTS,
   ...BS_CS_STUDENTS,
   ...BS_MAX_STUDENTS,
+  ...BS_PHYSICS_STUDENTS,
 ];
 
 export function getStudentBySlug(slug: string | undefined): Student | undefined {

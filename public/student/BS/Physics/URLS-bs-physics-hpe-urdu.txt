@@ -1,0 +1,31 @@
+# BS Physics 1st Semester (2026-2030), HPE 1st Semester (2026-2030), Urdu 7th Semester (2023-2027)
+# Count: 28
+
+14	Ahmad Fazal	BS Physics	BS Level	https://gcpeshawar.com/student/WxG_Ump3ou43fv8agtclVw
+18	Moaz Ahmad	BS Physics	BS Level	https://gcpeshawar.com/student/b5u4mmD195_BjUhWlXyY-w
+21	Muhammad Nabi	BS Physics	BS Level	https://gcpeshawar.com/student/ExwvAdo1Ea2RuO-tgtgsasJxQ9QUYHcYCdKQrjdrMKg
+02	Muhammad Abubakar	BS Physics	BS Level	https://gcpeshawar.com/student/sU3jymdR7jXjeFcfysGuW2x68DFDjgqdeYYFctqG_YA
+6	Dost Muhammad	BS Physics	BS Level	https://gcpeshawar.com/student/tyTPtBRQsaWZtbXRZYKpWQ
+25	Kifayat Ullah	BS Physics	BS Level	https://gcpeshawar.com/student/NiGv5Sh1DcNI05SgPW8wrp1-TgwZvWutYkY1OAYW_vw
+15	Shah Khalid	BS Physics	BS Level	https://gcpeshawar.com/student/GpXFtL_nnBG7K2_nWiu2ng
+12	Jalal Ahmad Khan	BS Physics	BS Level	https://gcpeshawar.com/student/1w1uPWU8vl_ooT4zJilUFpDtNttQwmk6l09wHERjWMI
+22	Muhammad Younas	BS Physics	BS Level	https://gcpeshawar.com/student/WuG5jNFCo6efikTKVSPTJzgKmp9HWHX3b10l1E_HbYg
+28	Muhammad Usman	BS Physics	BS Level	https://gcpeshawar.com/student/3MsG6ugco8TKteiRr7-EXb2tHiQa2LYpVMOc4rBAFgY
+01	Ubaid Ullah	BS Physics	BS Level	https://gcpeshawar.com/student/3rON2OSNnLvZvzlsvG7FJg
+5	Hasnain Ahmad	BS Physics	BS Level	https://gcpeshawar.com/student/u3it3iOqB3ypR7L5QXI-Zw
+4	Sher Ahmad	BS Physics	BS Level	https://gcpeshawar.com/student/zTZBXLVzpHvSmWTquf0T6A
+10	Muhammad Wisal	BS Physics	BS Level	https://gcpeshawar.com/student/vZuQEHOtjimHunzRq-rP0gQqDqpa29ws81EtUMc_mvA
+09	Waqar Ahmad	BS Physics	BS Level	https://gcpeshawar.com/student/kVFznDhWtejfOZY5xaqqaw
+03	Abdul Baais	BS Physics	BS Level	https://gcpeshawar.com/student/vDKNZ-SVtztI6KyRulMing
+16	Raheem Ullah	BS Physics	BS Level	https://gcpeshawar.com/student/Ll-1XhpAiQDCMpwRvtY7JA
+24	Owais Amin	BS Physics	BS Level	https://gcpeshawar.com/student/a0EGXrof1A8edo_qb1vhEg
+17	Kamran Nazir	BS Physics	BS Level	https://gcpeshawar.com/student/T4wOFtKfiauNsU3Zg54PJA
+07	Habib Ullah	BS Physics	BS Level	https://gcpeshawar.com/student/iQJ-UQseAl4hlAZdcUeYZA
+34	Abdur Rehman	BS Physics	BS Level	https://gcpeshawar.com/student/3WtxSgrPrRiMvSxq04S7dg
+23	Hamza Khan	BS Physics	BS Level	https://gcpeshawar.com/student/eQ7JSn5ftIt7UPQiOzQH3Q
+27	Muhammad Shahryar	BS Physics	BS Level	https://gcpeshawar.com/student/HKM_jCoJ0nSArWjyaTxHnVCsAcm0ZB2PS4pM6zH8pG8
+11	Shahsawar Khan	BS Physics	BS Level	https://gcpeshawar.com/student/uywr8jy9RdgkcYUpnzb1jt2Unc8J0cWqonBaxg5bBBo
+30	Kaleem Ullah	BS Physics	BS Level	https://gcpeshawar.com/student/wj_TbS-AxcpKERW0t04vlw
+HPE-2026-46	Muhammad Shaib	BS Health & Physical Education	BS Level	https://gcpeshawar.com/student/cCPKgMR-3vSu8AinpuRjNOwQJ-UBniSGuqH-d9P2kzY
+HPE-2026-47	Muhammad Hassan	BS Health & Physical Education	BS Level	https://gcpeshawar.com/student/DV5nKJAsqaWGsZcU4R9CTSuE7eJPe22LoQyZRTeypiE
+232250	Muhammad Rafiq	BS Urdu	BS Level	https://gcpeshawar.com/student/YaGtmrQkXnZTX4MRnowGX5rVTzQU2AXHfUdJgGH_ueE

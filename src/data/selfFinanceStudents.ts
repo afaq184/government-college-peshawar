@@ -4733,7 +4733,7 @@ export const SELF_FINANCE_STUDENTS: StudentRecord[] = [
     phone: '0301-3390873',
     address: 'Mulaghori, Khyber',
     status: 'Active',
-    photoFile: 'self-finance/phase_2_self-finance_data/phase_2_self-finance_pic_3/phase_2_self-finance_pic_3_pic/7288.jpeg'
+    photoFile: 'self-finance/phase_2_self-finance_data/phase_2_self-finance_pic_3/phase_2_self-finance_pic_3_pic/7288.jpg'
   },
   {
     slug: 'm-hanan-7289',

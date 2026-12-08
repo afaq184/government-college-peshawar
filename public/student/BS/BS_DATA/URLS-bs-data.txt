@@ -1,0 +1,57 @@
+# BS_DATA students
+# Count: 46
+
+
+# 1st year (Max)
+7278	Hamad Khan	Not Mentioned	1st year	Self Finance	2026-2028	https://gcpeshawar.com/student/bxek4VyWRUmUIe4ptU__Yg
+8279	M. Asfhan Shah	Computer Science	1st year	Self Finance	2026-2028	https://gcpeshawar.com/student/hER7V-51cvw5-4Fd4rJHNrHJGyqXYjgpjP0G_pzU6aI
+349	Hizbullah	Pre-Medical	1st year	Morning Shift	2026-2028	https://gcpeshawar.com/student/AykAweIdQuCpx-7obmNQ2w
+612-(A) Sports	M. Abbas	Pre-Medical	1st year	Morning Shift	2026-2028	https://gcpeshawar.com/student/NbUCF3OZVLa1hMo0lvYD3-FeJVAXbgY1kQrLc-1UM5Y
+162	M. Usman Ghani	Not Mentioned	1st year	Morning Shift	2026-2028	https://gcpeshawar.com/student/XMA3AkflsVXFJoCM0ahylzERsiFiZQySviKUJODBwM0
+2051	Abdullah Shinwari	Computer Science	1st year	Morning Shift	2026-2028	https://gcpeshawar.com/student/lTivKYUlf6elAu5uEByYIct4vLdI7BqhmTQacIH4BqQ
+8109	Abbas Ali	Computer Science	1st year	Self Finance	2026-2028	https://gcpeshawar.com/student/Y966rIAYzkl0_XrYbp498w
+7182	Muhammad Adnan	Pre-Medical	1st year	Self Finance	2026-2028	https://gcpeshawar.com/student/C1_0-y9UjZb3AxWgNZREaefH16z8d4yumTHpCJYQXgI
+
+# BS English 3rd Semester
+251446	CR Kamran Rahim	BS English	3rd Semester	BS Level	2025-2029	https://gcpeshawar.com/student/4mvo7vMaJLgcbxymgWKzv50_3oS9x3MqCmygeAKFBIc
+251444	Jibran Zeb	BS English	3rd Semester	BS Level	2025-2029	https://gcpeshawar.com/student/vFIKKsMV8lsLP1zV4a7Pq5-mYPN0tIP8dTsyx20ZPF0
+251443	M. Younas	BS English	3rd Semester	BS Level	2025-2029	https://gcpeshawar.com/student/widhIa4zP3I7jLCH1UCKNQ
+251448	Muhammad Junaid	BS English	3rd Semester	BS Level	2025-2029	https://gcpeshawar.com/student/pLtMXpkB3amR0EAKZnCfcshb-ksDk2hAQBvV21bq_MU
+251440	Safi Ullah	BS English	3rd Semester	BS Level	2025-2029	https://gcpeshawar.com/student/M4C6CshUPAvw3l9NF36Fr8aopN2m3EWUaBoL0JD-H1k
+251460	Raheel Ahmad	BS English	3rd Semester	BS Level	2025-2029	https://gcpeshawar.com/student/xU7LAsVOHIem2HgJHUrECaeA7J4116UtyoBDgE6waOg
+251449	Muhammad Salman	BS English	3rd Semester	BS Level	2025-2029	https://gcpeshawar.com/student/d7FmcytSo2d4m9V9lqaUkgD_WANO5X-R_1MXAEtgQQA
+251433	Muhammad Hilal	BS English	3rd Semester	BS Level	2025-2029	https://gcpeshawar.com/student/dO5IDBGrwuZhX6ybEd-0DtdZkGVayhAFBNI-z0DjGlk
+251445	Afaq Khan	BS English	3rd Semester	BS Level	2025-2029	https://gcpeshawar.com/student/4RuqohP43MZGyo0lFOMHuQI58ufdOUfppYKZh7mDN_g
+251458	Matiullah	BS English	3rd Semester	BS Level	2025-2029	https://gcpeshawar.com/student/OWl9-A5EGBjCHb20OuUMyAPRe1fn0bfQvRANaPu8zhQ
+251437	Irfan Ullah	BS English	3rd Semester	BS Level	2025-2029	https://gcpeshawar.com/student/c4XMfphv3AkDBitwFF6csI-3Vq4ITmey9UfH9fTzvgI
+251429	Zakir Ullah	BS English	3rd Semester	BS Level	2025-2029	https://gcpeshawar.com/student/qHwgOQpoav4eqHEKTjzHpBJqIQzscs7h1RK8nILGbv8
+251452	Muhammad Daud	BS English	3rd Semester	BS Level	2025-2029	https://gcpeshawar.com/student/UzRpb_A-dz6wfUPMhLDS2ukaWHuT2CKThld0waXQA3Q
+251432	Tariq Hussain	BS English	3rd Semester	BS Level	2025-2029	https://gcpeshawar.com/student/AXmvUUkkRJum0tWD-ssFzrx6I_t0OTca8rbnAbCAs-c
+51337	Abdur-Rehman-Sudais	BS English	3rd Semester	BS Level	2025-2029	https://gcpeshawar.com/student/03U2h7IhgsGnAUwUdt3QEnYyImKBGfFDFhl1reYQdu8
+251430	Waqar Ahmad	BS English	3rd Semester	BS Level	2025-2029	https://gcpeshawar.com/student/HkZ9Azuav-RybjM9qxSbSOzhcdO3rP3bNH8V0GllpYo
+251454	Muhammad Shehryar Nawaz	BS English	3rd Semester	BS Level	2025-2029	https://gcpeshawar.com/student/N8yo6sNatrmALSFqZSgHFNerpYNuzJuYU0pZWaGsDXA
+251431	M-Kashif Khan	BS English	3rd Semester	BS Level	2025-2029	https://gcpeshawar.com/student/-6ok4kKrsxNSrgURREafrOIridj2DNFzdGK7CqieT5E
+251457	M. Waleed	BS English	3rd Semester	BS Level	2025-2029	https://gcpeshawar.com/student/B4ymbuQPsORNYdZWzs_nDQ
+251450	Mubashir Khan	BS English	3rd Semester	BS Level	2025-2029	https://gcpeshawar.com/student/Hd1fOYZy92BeUA2lhuSN_IIBRFZYpKBUCdYxtyxS_gU
+251442	M. Afzal	BS English	3rd Semester	BS Level	2025-2029	https://gcpeshawar.com/student/nO0F5PkioDaQba0rlCIQlA
+251425	Aziz Ullah	BS English	3rd Semester	BS Level	2025-2029	https://gcpeshawar.com/student/t5MlGdcH29ZdA8YtVZ5_ShQ7uUr0V6z67KAVIWHWlMk
+251455	Muhammad Tufail	BS English	3rd Semester	BS Level	2025-2029	https://gcpeshawar.com/student/68TsH98aVs-DYMJofUWWpn0RpwP7iVN0odA8LVCPWHQ
+
+# BS Economics
+231833	Salman Khan	BS Economics	7th Semester	BS Level	2023-2027	https://gcpeshawar.com/student/jzAP6v0uN67sScjWv7Y8hD8FFI-kI3zB8eedFKcuMiA
+231854	Imad Malik	BS Economics	7th Semester	BS Level	2023-2027	https://gcpeshawar.com/student/2IdOcJ7ojxdZj7Rgjw0YFd15zgM3uTQWue3bD589-Xw
+242636	Haider Ali	BS Economics	5th Semester	BS Level	2024-2028	https://gcpeshawar.com/student/-_zaQBz9wFb2veyMdHeuuf2ZciQwyiXZ7ECUjjzDWYg
+242623	Fawad Ahmad	BS Economics	5th Semester	BS Level	2024-2028	https://gcpeshawar.com/student/5FNzOlSXjG3F-pX6h2kA75JTbuWzboyre3rWXpUxgwc
+242612	M. Talha	BS Economics	5th Semester	BS Level	2024-2028	https://gcpeshawar.com/student/ToX1NW5sBKxQk4mgueHXNQ
+242638	Attaullah	BS Economics	5th Semester	BS Level	2024-2028	https://gcpeshawar.com/student/k7KjNpkVCSVzpvh3SKG_i_8DJ2naYyKYutEoOEvwQ-U
+242632	Dawood Shah	BS Economics	5th Semester	BS Level	2024-2028	https://gcpeshawar.com/student/DiD5fSH_4iHkQ3uTVhvVEcJ0rBzwObHr1ot8J2dhKeM
+243677	Muhammad Usman	BS Economics	5th Semester	BS Level	2024-2028	https://gcpeshawar.com/student/3MsG6ugco8TKteiRr7-EXVXiKF9wN_CUnwAkr3I1FK4
+242613	Muhammad Haseeb	BS Economics	5th Semester	BS Level	2024-2028	https://gcpeshawar.com/student/fNU533JI9M2TRnsI_oJkl9GKkzyvwnoLiDVMfEsfdqY
+242611	Iftikhar Aslam	BS Economics	5th Semester	BS Level	2024-2028	https://gcpeshawar.com/student/jqDLDITd1wYQ_7BP53XjrZIHgYrTqC6yjS4w8mqNYx4
+242620	Ziaullah	BS Economics	5th Semester	BS Level	2024-2028	https://gcpeshawar.com/student/wy1IIvwKRxWwdCabr1TOgA
+New Student	Rashid Gul	BS Economics	5th Semester	BS Level	2024-2028	https://gcpeshawar.com/student/tQFcZ9-sddr4pEo9lTotEdjt1wnAnmQ3T7qLU_iL_lI
+242637	Tanveer Khan	BS Economics	5th Semester	BS Level	2024-2028	https://gcpeshawar.com/student/0GYcLXgjafOileTqzygmxprwpDqXZePcvlZFlsUD4TI
+242630	Muneeb ur Rehman	BS Economics	5th Semester	BS Level	2024-2028	https://gcpeshawar.com/student/xu7s6A1bibE1fiV5PLcCfHSbobv0T-OeF51bDrEWUwo
+
+# BS Botany 3rd Semester
+251037	Abrar	BS Botany	3rd Semester	BS Level	2025-2029	https://gcpeshawar.com/student/CrIMHEPNXeuIN0nkAa_Ocg
